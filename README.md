@@ -46,7 +46,13 @@ Investigate factors driving churn among Fiber Optic users.
 Promote technical support services.
 Offer loyalty rewards and retention incentives.
 
+Author
 
+Tilemachos Chatzivasileiou
+
+Mathematics Graduate | Aspiring Data Analyst
+
+LinkedIn: Tilemachos Chatzivasileiou
 
 
 
